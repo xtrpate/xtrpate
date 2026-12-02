@@ -1,11 +1,11 @@
 # Robin Nicolas
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=soft&color=0F172A&height=120&section=header&text=Robin%20Nicolas&fontSize=42&fontColor=38BDF8&fontAlignY=40&desc=Backend%20Development%20%C2%B7%20Web%20Applications%20%C2%B7%20APIs&descSize=14&descAlignY=70" width="100%" alt="Robin Nicolas header" />
+  <img src="https://capsule-render.vercel.app/api?type=soft&color=0F172A&height=120&section=header&text=Robin%20Nicolas&fontSize=42&fontColor=38BDF8&fontAlignY=40&desc=Aspiring%20Web%20Developer%20%C2%B7%20Web%20Applications%20%C2%B7%20APIs&descSize=14&descAlignY=70" width="100%" alt="Robin Nicolas header" />
 </div>
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&duration=2800&pause=1200&color=38BDF8&center=true&vCenter=true&width=460&lines=Backend-focused+Web+Developer;Building+REST+APIs+and+Web+Applications;JavaScript+%7C+Node.js+%7C+Express.js;Learning+and+Building+Every+Day" alt="Typing introduction" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&duration=2800&pause=1200&color=38BDF8&center=true&vCenter=true&width=460&lines=Aspiring+Web+Developer;Building+REST+APIs+and+Web+Applications;JavaScript+%7C+Node.js+%7C+Express.js;Learning+and+Building+Every+Day" alt="Typing introduction" />
 </div>
 
 <div align="center">
@@ -20,9 +20,9 @@
 
 ### About
 
-I'm an Information Technology student and backend-focused web developer interested in building practical, reliable, and maintainable web applications.
+I'm an Information Technology student and **aspiring web developer** interested in building practical, reliable, and maintainable web applications.
 
-I enjoy working on the backend side of development, particularly designing REST APIs, structuring databases, implementing authentication and authorization, and integrating different services into a complete application.
+I enjoy developing web applications, particularly working with backend systems, designing REST APIs, structuring databases, implementing authentication and authorization, and integrating different services into a complete application.
 
 My development experience comes from hands-on academic and personal projects, where I've worked with **JavaScript, Node.js, Express.js, React, and MySQL**.
 
@@ -62,7 +62,7 @@ I believe in learning by building, understanding how systems work behind the sce
 
 **Development Tools**
 
-<img src="https://skillicons.dev/icons?i=git,github,figma&theme=dark" alt="Development tools" />
+<img src="https://skillicons.dev/icons?i=git,github&theme=dark" alt="Development tools" />
 
 <br/><br/>
 
@@ -89,7 +89,7 @@ I believe in learning by building, understanding how systems work behind the sce
 
 **Database** — MySQL, SQL, and relational database concepts.
 
-**Tools & Integrations** — Git, GitHub, Figma, Render, Aiven, PayMongo, Brevo, and Cloudinary.
+**Tools & Integrations** — Git, GitHub, Render, Aiven, PayMongo, Brevo, and Cloudinary.
 
 **3D & Visualization** — Three.js and React-Konva.
 
@@ -97,7 +97,7 @@ I believe in learning by building, understanding how systems work behind the sce
 
 ### Currently Focused On
 
-- Strengthening backend development fundamentals.
+- Strengthening web development fundamentals.
 - Improving REST API architecture and implementation.
 - Learning better database design and optimization.
 - Building reusable and maintainable software.
